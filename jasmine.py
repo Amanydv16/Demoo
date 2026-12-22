@@ -1,0 +1,1 @@
+print("ToC samjha de")
